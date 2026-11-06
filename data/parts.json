@@ -1,0 +1,12 @@
+{
+ "parts": {
+  "40-lembata.json": {
+   "acts": [
+    "regencies/lembata/perda-2013-005-kesehatan-ibu-dan-bayi-baru-lahir-di-kabupaten-lembata",
+    "regencies/lembata/perda-2013-006-pelestarian-duang-dan-kwaka-di-wilayah-kota-lewoleba-sebagai-hutan"
+   ],
+   "sha256": "a3ec8d536c6aa0a12afbc2e8cd4e7ea2a93f434aa2ea7653152b6672569166ed"
+  }
+ },
+ "schema": 1
+}

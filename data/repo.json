@@ -1,0 +1,18 @@
+{
+ "country": "ID-NT",
+ "name": "East Nusa Tenggara (Indonesia)",
+ "tz": "Asia/Makassar",
+ "future_branch": "future",
+ "publisher": "JDIH kabupaten and kota of Provinsi Nusa Tenggara Timur",
+ "history": "as-enacted",
+ "units": [
+  {
+   "id": "lembata",
+   "folder": "regencies/lembata",
+   "name": "Kabupaten Lembata",
+   "code": "ID-NT-LEMBATA",
+   "source": "jdih.lembatakab.go.id",
+   "official_code": "53.13"
+  }
+ ]
+}

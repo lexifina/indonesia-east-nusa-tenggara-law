@@ -1,0 +1,10 @@
+Law texts
+
+The texts in this repository are Peraturan Daerah (Perda) of the kabupaten (regencies) and kota (cities) of Provinsi Nusa Tenggara Timur (Indonesia) as enacted, from the copies (salinan) published by each unit's JDIH (Jaringan Dokumentasi dan Informasi Hukum) website: jdih.lembatakab.go.id.
+
+- Copyright: Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta, Pasal 42: "Tidak ada Hak Cipta atas hasil karya berupa: a. hasil rapat terbuka lembaga negara; b. peraturan perundang-undangan; c. pidato kenegaraan atau pidato pejabat Pemerintah; d. putusan pengadilan atau penetapan hakim; dan e. kitab suci atau simbol keagamaan." (There is no copyright in ... b. laws and regulations.) A Peraturan Daerah Provinsi, Kabupaten or Kota is one of the peraturan perundang-undangan listed in Pasal 7(1) of Undang-Undang Nomor 12 Tahun 2011.
+- The texts are reproduced without change to their wording; only the arrangement (one file per Pasal, one paragraph per line) is Lexifina's. No government or JDIH endorses this repository.
+
+Attribution: Source: the JDIH websites named above.
+
+Everything else (the git history's structure, the tools and the documentation): CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/legalcode

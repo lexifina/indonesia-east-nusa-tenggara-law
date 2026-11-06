@@ -1,0 +1,8 @@
+{
+  "path": "id-nt",
+  "code": "ID-NT",
+  "name": "East Nusa Tenggara (Indonesia)",
+  "level": "province",
+  "repo": "https://github.com/lexifina/indonesia-east-nusa-tenggara-law",
+  "build": "built: Peraturan Daerah (Perda) of the kabupaten and kota of Provinsi Nusa Tenggara Timur, as enacted, Indonesian text, each unit from its own JDIH website (regencies/<unit>, cities/<unit>)"
+}

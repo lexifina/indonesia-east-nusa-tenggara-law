@@ -1,0 +1,35 @@
+{
+ "country": "ID-NT",
+ "acts": [
+  {
+   "slug": "regencies/lembata/perda-2013-005-kesehatan-ibu-dan-bayi-baru-lahir-di-kabupaten-lembata",
+   "unit": "lembata",
+   "short": "Perda Lembata Regency 5/2013",
+   "title": "PERATURAN DAERAH KABUPATEN LEMBATA NOMOR 5 TAHUN 2013 TENTANG KESEHATAN IBU DAN BAYI BARU LAHIR DI KABUPATEN LEMBATA",
+   "url": "https://jdih.lembatakab.go.id/dokumen/view?id=19",
+   "versions": [
+    {
+     "from": "2013-05-17",
+     "units": 34,
+     "source_url": "https://jdih.lembatakab.go.id/common/dokumen/perda5tentangkibladikabupatenlembata.pdf",
+     "sha256": "ede35868fc8962fbebd18fc4c77d07b92f4fc6df47be132f730ec0e23d58b964"
+    }
+   ]
+  },
+  {
+   "slug": "regencies/lembata/perda-2013-006-pelestarian-duang-dan-kwaka-di-wilayah-kota-lewoleba-sebagai-hutan",
+   "unit": "lembata",
+   "short": "Perda Lembata Regency 6/2013",
+   "title": "PERATURAN DAERAH KABUPATEN LEMBATA NOMOR 6 TAHUN 2013 TENTANG PELESTARIAN DUANG DAN KWAKA DI WILAYAH KOTA LEWOLEBA SEBAGAI HUTAN KOTA",
+   "url": "https://jdih.lembatakab.go.id/dokumen/view?id=20",
+   "versions": [
+    {
+     "from": "2013-05-17",
+     "units": 32,
+     "source_url": "https://jdih.lembatakab.go.id/common/dokumen/perda6duangdankwakahasilpmbahasangab.komisii.pdf",
+     "sha256": "2b4adac6e0ebbba756128c393b379fe7b6e1360a3c61b4e61d5f43f445bc6d0a"
+    }
+   ]
+  }
+ ]
+}
