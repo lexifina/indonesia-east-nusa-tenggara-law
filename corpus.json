@@ -1,0 +1,21 @@
+{
+ "corpus": "id/east-nusa-tenggara/regional/acts",
+ "path": "indonesia/east-nusa-tenggara/regional/acts",
+ "acts": 2,
+ "future_branch": "future",
+ "publisher": "JDIH kabupaten and kota of Provinsi Nusa Tenggara Timur",
+ "name": "East Nusa Tenggara (Indonesia)",
+ "code": "ID-NT",
+ "language": "id",
+ "coverage": "2 acts, 2 dated versions from 2013-05-17 to 2013-05-17; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2013-05-17",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: JDIH kabupaten and kota of Provinsi Nusa Tenggara Timur.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
+ }
+}
